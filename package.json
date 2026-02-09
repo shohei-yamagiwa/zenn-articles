@@ -1,0 +1,21 @@
+{
+  "name": "zenn-articles",
+  "version": "1.0.0",
+  "description": "An articles of zenn.dev",
+  "homepage": "https://github.com/shohei-yamagiwa/zenn-articles#readme",
+  "bugs": {
+    "url": "https://github.com/shohei-yamagiwa/zenn-articles/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shohei-yamagiwa/zenn-articles.git"
+  },
+  "license": "ISC",
+  "author": "shohei-yamagiwa",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {},
+  "dependencies": {
+    "zenn-cli": "^0.4.5"
+  }
+}
